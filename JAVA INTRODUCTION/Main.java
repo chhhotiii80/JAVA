@@ -7,8 +7,13 @@
 
 
 public class Main {
-    public static void main (String [] args) {
+    public static void main(String[] args) {
+        Message.printMessage();
+    }
+}
 
-        System.out.println ("Hello World");
+class Message {
+    static void printMessage() {
+        System.out.println("Message printed from another class.");
     }
 }
