@@ -1,6 +1,6 @@
 class PersonalInformation {
     public static void main(String[] args) {
-        String name = "Yatharth";
+        String name = "Sonali";
         int age = 20;
         char grade = 'A';
 
