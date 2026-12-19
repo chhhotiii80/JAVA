@@ -41,7 +41,7 @@ public class BranchingDemo {
     }
 
     static void displayMessage() {
-        System.out.println("Inside displayMessage method.");
+        System.out.println("Inside display Message method.");
         return;
     }
 }
