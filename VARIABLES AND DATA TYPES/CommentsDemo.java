@@ -7,8 +7,8 @@
 
 
 public class CommentsDemo {
-    public static void main(String[] args) {
+    public static void main (String[] args) {
 
-        System.out.println("Comments are ignored by the compiler.");
+        System.out.println ("Comments are ignored by the compiler.");
     }
 }

@@ -1,4 +1,14 @@
-//
+/*
+final double PI = 3.14159;
+ final makes the variable constant.
+ The value of PI cannot be changed later.
+ PI is written in uppercase because it is a constant.
+double radius = 7;
+This stores the radius of the circle.
+double area = PI * radius * radius;
+The formula used is:Area of circle = π × radius × radius
+Output Area of circle = 153.93791 
+*/
 
 
 

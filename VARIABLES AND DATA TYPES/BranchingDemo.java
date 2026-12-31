@@ -5,11 +5,11 @@
 
 
 public class BranchingDemo {
-    public static void main(String[] args) {
+    public static void main (String[] args) {
 
         // BREAK STATEMENT
         
-        System.out.println("BREAK EXAMPLE");
+        System.out.println ("BREAK EXAMPLE");
 
         for (int i = 1; i <= 5; i++) {
             if (i == 4) {
@@ -21,7 +21,7 @@ public class BranchingDemo {
 
         // CONTINUE STATEMENT
 
-        System.out.println("CONTINUE EXAMPLE");
+        System.out.println ("CONTINUE EXAMPLE");
 
         for (int i = 1; i <= 5; i++) {
             if (i == 3) {
@@ -33,15 +33,15 @@ public class BranchingDemo {
 
         // RETURN STATEMENT
 
-        System.out.println("RETURN EXAMPLE");
+        System.out.println ("RETURN EXAMPLE");
 
         displayMessage();
 
-        System.out.println("Back in main method.");
+        System.out.println ("Back in main method.");
     }
 
     static void displayMessage() {
-        System.out.println("Inside display Message method.");
+        System.out.println ("Inside display Message method.");
         return;
     }
 }
